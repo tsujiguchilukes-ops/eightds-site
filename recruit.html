@@ -310,7 +310,7 @@
         <dt>昇給</dt>
         
         <dd class="sm"><b>46</b><small>万円</small>
-        <span class="d">社員の実例です！<br>アルバイトから入った<span class="nw">7年目の社員は、</span><span class="nw">入社時34万円から</span><span class="nw"><strong>今は46万円</strong>。</span><br><span class="nw">4年目・5年目の社員は</span><span class="nw">40万円です。</span><br>1年に2回上がる社員も！</span></dd>
+        <span class="d">社員の実例です！<br>アルバイトから入った<span class="nw">7年目の社員は、</span><span class="nw">正社員になった時の34万円から</span><span class="nw"><strong>今は46万円</strong>。</span><br><span class="nw">4年目・5年目の社員は</span><span class="nw">40万円です。</span><br>1年に2回上がる社員も！</span></dd>
       </div>
       <div>
         <dt>賞与</dt>
@@ -360,7 +360,7 @@
         <dt><span class="nw">アルバイト</span> <span class="nw">勤務時間</span></dt>
         
         <dd class="sm"><b>7:00</b><span class="rng">〜</span><b>17:00</b>
-        <span class="d">休憩1時間。現地集合の日は8:00から。<br><strong>日給保障付き</strong>。早く終わった日も日給は満額です。</span></dd>
+        <span class="d">休憩1時間。現地集合の日は8:00から。<br><strong>日給保証付き</strong>。早く終わった日も日給は満額です。</span></dd>
       </div>
     </dl>
   </div>
@@ -488,14 +488,14 @@
       <summary>アルバイトの募集要項を開く</summary>
     <table class="tbl">
       <caption>アルバイト（配送アシスタント）の募集要項</caption>
-      <tr><th scope="row">給与</th><td><strong>日給11,980円</strong>　別途、交通費1,000円を支給します<br>（内訳：基本日給10,361円＋固定残業代1,619円／1日1時間分。1時間を超えた残業代は別途支給します）<br>日給保障付き／<strong>日払いに対応しています</strong>（20日締め・当月末払いも選べます）</td></tr>
+      <tr><th scope="row">給与</th><td><strong>日給11,980円</strong>　別途、交通費1,000円を支給します<br>（内訳：基本日給10,361円＋固定残業代1,619円／1日1時間分。1時間を超えた残業代は別途支給します）<br>日給保証付き／<strong>日払いに対応しています</strong>（20日締め・当月末払いも選べます）</td></tr>
       <tr><th scope="row">職種</th><td>配送アシスタント（家電配送の助手）</td></tr>
       <tr><th scope="row">仕事内容</th><td>ドライバーの助手です。<strong>運転はドライバーにお任せです。</strong>助手席に座って現場へ向かい、2人1組で作業します。</td></tr>
       <tr><th scope="row">対象</th><td>未経験の方も歓迎です。運転はしないので、助手席から始められます。</td></tr>
       
       <tr><th scope="row">送迎</th><td><strong>浦安駅か、その日の現場の最寄り駅まで送迎します</strong></td></tr>
       <tr><th scope="row">勤務地</th><td>浦安本社（千葉県浦安市富士見<span class="nw">3-11-1</span> <span class="nw">舞浜ガーデンヒルズ207号室</span>）</td></tr>
-      <tr><th scope="row">勤務時間</th><td>7:00〜17:00（休憩1時間）<br>日給保障付きのため、早く終わっても日給は変わりません</td></tr>
+      <tr><th scope="row">勤務時間</th><td>7:00〜17:00（休憩1時間）<br>日給保証付きのため、早く終わっても日給は変わりません</td></tr>
       
       <tr><th scope="row">シフト</th><td>ご都合を伺って決めます</td></tr>
       <tr><th scope="row">集合・解散</th><td>現地集合・現地解散も可能です（現地集合の場合は8:00集合）</td></tr>
@@ -545,6 +545,7 @@
           <strong>浦安本社</strong>　〒279-0043 千葉県浦安市富士見<span class="nw">3-11-1</span> <span class="nw">舞浜ガーデンヒルズ207号室</span><br><br>
           <strong>埼玉営業所</strong>　〒352-0011 埼玉県新座市<span class="nw">野火止2-11-25</span><br><br>
 </address>
+        <p class="ftel-link">TEL <a href="tel:0473810142">047-381-0142</a></p>
         <p class="ftel-link"><a href="contact.html">拠点・連絡先を見る</a></p>
       </div>
       <ul class="fnav">
@@ -606,5 +607,8 @@
 <script src="assets/line.js?v=202610071800"></script>
 <script src="assets/bar-wait.js?v=202610051800"></script>
 <script src="https://hp-dashboard-seven.vercel.app/e.js" data-site="eightds" defer></script>
+<script>/* 11/29 ページ内リンク：画像の読み込みで位置がずれた分を着いた後に合わせ直す */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;var el=document.querySelector(id);if(!el)return;[700,1500].forEach(function(ms){setTimeout(function(){var r=el.getBoundingClientRect();if(Math.abs(r.top)>150)el.scrollIntoView({block:'start'});},ms);});});
+</script>
 </body>
 </html>
