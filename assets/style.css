@@ -2724,3 +2724,22 @@ p,li,dd,td{text-wrap:pretty}
   .rnp-note{font-size:13px}
   p.who{font-size:13.5px}
 }
+
+/* 2026-12-27 応募フォームの入口（トップの条件の板・会社概要の採用の帯） */
+.rnp-cta.rnp-apply{background:var(--brand);color:#fff}
+.rnp-cta.rnp-apply:hover{background:#0E4F9E;color:#fff}
+.rnp-cta.rnp-apply:active{background:#0B4186}
+.rnp-cta.rnp-apply:focus-visible{outline-color:#fff}
+.rband .rgo{display:flex;flex-direction:column;gap:14px;width:min(100%,400px)}
+.rband .rgo .btn{width:100%}
+@media(max-width:520px){.rband .rgo .btn{font-size:16px;gap:10px;padding:18px 20px;white-space:nowrap}}
+.rband .btn-apply{background:#FFF7EA;color:var(--accent);border:2px solid #FFF7EA;box-shadow:none}
+.rband .btn-apply::before{background:#fff}
+@media(max-width:345px){
+  .rnp-cta.rnp-apply{gap:6px;font-size:14px;letter-spacing:0;white-space:nowrap}
+}
+@media(max-width:368px){
+  .rband .rgo .btn{justify-content:center;font-size:15.5px;padding-left:12px;padding-right:12px}
+  .rband .rgo .btn::after{display:none}
+}
+.rband .btn:focus-visible{outline-color:#fff}

@@ -1139,3 +1139,17 @@ body.saiyo2 section[id],body.saiyo2 [id]{scroll-margin-top:70px}
 @media (min-width:360px){ .s2swipe{display:none} }
 @media (max-width:720px){ .s2said-lab{font-size:14px} }
 .s2sec p.note a,.s2 p.note a{display:inline-block;padding:12px 0}
+
+/* 2026-12-27 応募フォームの入口を、文字のリンクから枠つきのボタンに */
+.s2apply{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:0;padding:8px 16px;
+  border:2px solid var(--brand);border-radius:999px;background:#fff;color:var(--brand);font-size:16px;font-weight:700;text-decoration:none;text-align:center}
+.s2apply:hover{background:#E3EEFA}
+.s2apply:active{transform:scale(.97)}
+.s2apply:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:520px){.s2apply{font-size:15px;min-height:50px}}
+@media(max-width:345px){.s2apply{font-size:13.5px;letter-spacing:0;white-space:nowrap;padding:8px}}
+@media (min-width:721px){
+  .s2apply{min-height:60px;font-size:18px;background:transparent;border-color:#fff;color:#fff}
+  .s2apply:hover{background:rgba(255,255,255,.14);color:#fff}
+  .s2apply:focus-visible{outline-color:#FFB000}
+}
